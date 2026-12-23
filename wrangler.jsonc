@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "web-41411012",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "STATE_KV",
+      "id": "4d6559b5efb84a8b85d8d03ec3291942"
+    }
+  ]
+}

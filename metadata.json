@@ -1,0 +1,8 @@
+{
+  "name": "AI 旅館情緒雷達 - 智慧旅客體驗與客訴預警系統",
+  "description": "運用 AI 即時分析旅客文字回饋與對話情緒，提早發掘不滿與焦慮，主動通報前台人員與管理層，實現從被動客訴到主動關懷的智慧飯店管理平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
